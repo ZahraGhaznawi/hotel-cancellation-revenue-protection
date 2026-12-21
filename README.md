@@ -6,6 +6,10 @@ This project applies business analytics and machine learning to identify hotel b
 
 Completed as part of my MSc in Business Analytics at Ajman University.
 
+## Dashboard
+![Hotel Cancellation Dashboard](Dashboard_Preview.png)
+
+
 ## Business Objectives
 - Identify key factors associated with hotel cancellations.
 - Segment bookings based on cancellation risk.
@@ -42,8 +46,6 @@ Completed as part of my MSc in Business Analytics at Ajman University.
 - Approximately 39.15% of estimated booking value was associated with cancelled bookings.
 - Logistic regression generated a higher estimated net benefit under the assumed intervention scenario.
 
-## Dashboard
-![Hotel Cancellation Dashboard](Dashboard_Preview.png)
 
 ## Skills Demonstrated
 - Descriptive, predictive and prescriptive analytics
